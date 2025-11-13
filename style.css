@@ -1,0 +1,244 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-container {
+    height: 100vh;
+    background: linear-gradient(to bottom, #A020F0, #7B68EE, #79bceb);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: transparent;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.logo svg {
+    width: 100px;
+}
+
+nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+nav ul li a:hover {
+    opacity: 0.8;
+}
+
+.auth-buttons .signup-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-right: 10px;
+    transition: background 0.3s, color 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.auth-buttons .signup-btn:hover {
+    /* background: rgba(255, 255, 255, 0.1); */
+}
+
+.auth-buttons .login-btn {
+    background: white;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+main h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 7rem; /* Increased size */
+    margin-bottom: 0px;
+    font-weight: 400; /* Lighter font */
+    transform: translateY(-50px); /* Moved further up */
+    color: white;
+}
+
+main p {
+    font-size: 1.4rem;
+    color: #e0e0e0;
+    max-width: 600px;
+    margin-top: -30px; /* Lifted further up */
+    margin-bottom: 30px;
+}
+
+.cta-buttons {
+    position: relative;
+}
+
+.cta-buttons .start-designing-btn {
+    background: white;
+    color: #333;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-right: 20px;
+    font-size: 1.1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cta-buttons .start-designing-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.cta-buttons .explore-launches-btn {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 20px 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.1rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s, transform 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cta-buttons .explore-launches-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+
+
+.t-logo {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    fill: white; /* Changed to white for better visibility */
+    width: 80px; /* Increased size */
+    height: 80px; /* Increased size */
+}
+
+.cap-logo {
+    position: absolute;
+    right: 10%;
+    bottom: 10%;
+    stroke: grey; /* Grey color */
+    fill: none; /* Ensure no fill */
+    width: 80px; /* Match .t-logo size */
+    height: 80px; /* Match .t-logo size */
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        position: static;
+        transform: none;
+        margin-top: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .auth-buttons {
+        margin-top: 20px;
+    }
+
+    main h1 {
+        font-size: 4rem;
+        transform: translateY(0);
+    }
+
+    main p {
+        font-size: 1.2rem;
+        margin-top: 0;
+    }
+
+    .cta-buttons .start-designing-btn,
+    .cta-buttons .explore-launches-btn {
+        padding: 15px 30px;
+        font-size: 1rem;
+    }
+
+    .bottom-icons {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        display: none;
+    }
+
+    main h1 {
+        font-size: 3rem;
+    }
+
+    main p {
+        font-size: 1rem;
+    }
+
+    .cta-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .cta-buttons .start-designing-btn,
+    .cta-buttons .explore-launches-btn {
+        width: 100%;
+        margin-right: 0;
+    }
+}
